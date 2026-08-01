@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-07-20T12:52:07.9830578Z",
-  "totalActiveMods": 140,
+  "exportedAt": "2026-08-01T20:13:08.3971792Z",
+  "totalActiveMods": 141,
   "mods": [
     {
       "author": "Captolamia",
@@ -54,7 +54,7 @@
       "author": "Andreas Pardeike",
       "name": "Achtung!",
       "steamId": "730936602",
-      "version": "4.1.11.1"
+      "version": "4.1.12"
     },
     {
       "author": "Soul, Phaneron, Bradson",
@@ -237,6 +237,12 @@
       "version": null
     },
     {
+      "author": "Garethp",
+      "name": "Family Tree",
+      "steamId": "2841325586",
+      "version": null
+    },
+    {
       "author": "Halicade",
       "name": "Femboy Trait",
       "steamId": "3456372752",
@@ -321,10 +327,10 @@
       "version": null
     },
     {
-      "author": "Mlie",
+      "author": "ChippedChap",
       "name": "I Clearly Have Enough! (Continued)",
       "steamId": "2023661266",
-      "version": "1.6.1"
+      "version": "1.6.2"
     },
     {
       "author": "Ludeon Studios",
@@ -435,12 +441,6 @@
       "version": null
     },
     {
-      "author": "百色",
-      "name": "More shooting walls",
-      "steamId": "3625955924",
-      "version": "1"
-    },
-    {
       "author": "Zaljerem",
       "name": "Music Manager (Continued)",
       "steamId": "3220120457",
@@ -516,6 +516,12 @@
       "author": "RimWorld-CrowdControl",
       "name": "RimWorld CrowdControl",
       "steamId": "2865072319",
+      "version": null
+    },
+    {
+      "author": "kanboru",
+      "name": "Rimworld Interactive Chat Service - Addon",
+      "steamId": "3760183125",
       "version": null
     },
     {
