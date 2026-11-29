@@ -1,15 +1,27 @@
 {
-  "exportedAt": "2026-08-01T20:13:08.3971792Z",
-  "totalActiveMods": 141,
+  "exportedAt": "2026-11-29T13:11:58.0321550Z",
+  "totalActiveMods": 161,
   "mods": [
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Personal Storage",
+      "steamId": "3790491147",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Storyteller",
+      "steamId": "3794174734",
+      "version": "1.2.0"
+    },
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": null
+      "version": "1.57.0"
     },
     {
-      "author": "CAP",
+      "author": "Captolamia",
       "name": "[CAP] Thunder Snow",
       "steamId": "3590107592",
       "version": null
@@ -18,6 +30,18 @@
       "author": "FrozenSnowFox",
       "name": "[FSF] Complex Jobs",
       "steamId": "2069684319",
+      "version": null
+    },
+    {
+      "author": "Oganesson",
+      "name": "[Og] Immersive Filter",
+      "steamId": "3735827910",
+      "version": null
+    },
+    {
+      "author": "Oganesson",
+      "name": "[Og] Repair Your Gear",
+      "steamId": "3513376486",
       "version": null
     },
     {
@@ -42,7 +66,7 @@
       "author": "1trickPwnyta",
       "name": "1trickPwnyta's Defaults",
       "steamId": "3285178686",
-      "version": "1.9.4a"
+      "version": "1.9.4b"
     },
     {
       "author": "SamBucher",
@@ -54,7 +78,7 @@
       "author": "Andreas Pardeike",
       "name": "Achtung!",
       "steamId": "730936602",
-      "version": "4.1.12"
+      "version": "4.1.15"
     },
     {
       "author": "Soul, Phaneron, Bradson",
@@ -81,10 +105,10 @@
       "version": null
     },
     {
-      "author": "Ludeon Studios",
-      "name": "Anomaly",
-      "steamId": null,
-      "version": null
+      "author": "Argón",
+      "name": "Argonic Core",
+      "steamId": "2944251509",
+      "version": "1.6.2"
     },
     {
       "author": "Epicguru (James B)",
@@ -117,6 +141,12 @@
       "version": null
     },
     {
+      "author": "ctdj",
+      "name": "Boots on the Rim",
+      "steamId": "3823199976",
+      "version": "0.5.0"
+    },
+    {
       "author": "Holgast",
       "name": "British English Translation",
       "steamId": "2803125831",
@@ -138,13 +168,19 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.4.0"
+      "version": "3.4.9.0"
     },
     {
       "author": "void",
       "name": "Character Editor",
       "steamId": "1874644848",
-      "version": "1.6.1"
+      "version": "1.7.1"
+    },
+    {
+      "author": "Ren7z",
+      "name": "Clean Textures",
+      "steamId": "2865361569",
+      "version": null
     },
     {
       "author": "CrashM",
@@ -174,31 +210,31 @@
       "author": "Dubwise",
       "name": "Dubs Bad Hygiene",
       "steamId": "836308268",
-      "version": "3.1.2800"
+      "version": "3.2.3260"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Break Mod",
       "steamId": "1722398508",
-      "version": "1.0.1685"
+      "version": "1.0.2152"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Mint Menus",
       "steamId": "1446523594",
-      "version": "1.3.1247"
+      "version": "1.3.1704"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Mint Minimap",
       "steamId": "1662119905",
-      "version": "1.3.791"
+      "version": "1.3.821"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Rimatomics",
       "steamId": "1127530465",
-      "version": "1.7.3551"
+      "version": "1.7.3986"
     },
     {
       "author": "Zeracronius",
@@ -231,15 +267,21 @@
       "version": null
     },
     {
-      "author": "jaeger972",
-      "name": "Faction Territories and Vassalage",
-      "steamId": "3626725895",
+      "author": "Argón",
+      "name": "Expanded Materials - Christmas",
+      "steamId": "2687653217",
+      "version": "2025.0"
+    },
+    {
+      "author": "Rainbeau Flambe (original) & Kiame Vivacity (1.0 to 1.3) & TheRealLemon",
+      "name": "Faction Control (1.4-1.6)",
+      "steamId": "2882785581",
       "version": null
     },
     {
-      "author": "Garethp",
-      "name": "Family Tree",
-      "steamId": "2841325586",
+      "author": "jaeger972",
+      "name": "Faction Territories and Vassalage",
+      "steamId": "3626725895",
       "version": null
     },
     {
@@ -267,6 +309,12 @@
       "version": null
     },
     {
+      "author": "m00nl1ght",
+      "name": "Geological Landforms",
+      "steamId": "2773943594",
+      "version": null
+    },
+    {
       "author": "Nepenthe",
       "name": "Get Off My Gravship!",
       "steamId": "3548548674",
@@ -276,7 +324,7 @@
       "author": "Aelanna",
       "name": "Get Out Of My Chair!",
       "steamId": "3119651616",
-      "version": "1.4.1"
+      "version": "1.5.0"
     },
     {
       "author": "Krypt",
@@ -294,7 +342,7 @@
       "author": "sumghai",
       "name": "Hamefura",
       "steamId": "2317290564",
-      "version": "1.5.0"
+      "version": "1.6.0"
     },
     {
       "author": "LenzaRNG",
@@ -306,7 +354,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "2.4.2.0"
+      "version": "3.0.4.0"
     },
     {
       "author": "TadasTheLithuanian,  ported by b0nk",
@@ -321,16 +369,10 @@
       "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "HugsLib",
-      "steamId": "818773962",
-      "version": null
-    },
-    {
       "author": "ChippedChap",
       "name": "I Clearly Have Enough! (Continued)",
       "steamId": "2023661266",
-      "version": "1.6.2"
+      "version": "1.7.0"
     },
     {
       "author": "Ludeon Studios",
@@ -354,7 +396,7 @@
       "author": "Mlie",
       "name": "Just Put It Over There",
       "steamId": "2856471776",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Kilo",
@@ -387,6 +429,12 @@
       "version": null
     },
     {
+      "author": "Hysteria82",
+      "name": "Lisa's Western Apparel",
+      "steamId": "3671050660",
+      "version": null
+    },
+    {
       "author": "LeutianKane",
       "name": "LK Airtight patch",
       "steamId": "3548572617",
@@ -399,12 +447,6 @@
       "version": null
     },
     {
-      "author": "LeutianKane",
-      "name": "LK Resources Mod",
-      "steamId": "3531934234",
-      "version": "1.0.1.4"
-    },
-    {
       "author": "Little White Mouse",
       "name": "LWM's Deep Storage",
       "steamId": "3532608331",
@@ -414,6 +456,12 @@
       "author": "カタストロフ/NozoMe",
       "name": "Map Mode Framework",
       "steamId": "3296654393",
+      "version": null
+    },
+    {
+      "author": "m00nl1ght",
+      "name": "Map Preview",
+      "steamId": "2800857642",
       "version": null
     },
     {
@@ -441,10 +489,16 @@
       "version": null
     },
     {
+      "author": "百色",
+      "name": "More shooting walls",
+      "steamId": "3625955924",
+      "version": "1.0"
+    },
+    {
       "author": "Zaljerem",
       "name": "Music Manager (Continued)",
       "steamId": "3220120457",
-      "version": "1.0.5"
+      "version": "1.1.2"
     },
     {
       "author": "Mehni",
@@ -457,6 +511,24 @@
       "name": "Odyssey",
       "steamId": null,
       "version": null
+    },
+    {
+      "author": "Peppsen",
+      "name": "P-Music",
+      "steamId": "725130005",
+      "version": null
+    },
+    {
+      "author": "Kiame Vivacity, Missionz3r0, Vendan, simeyo",
+      "name": "Path Avoid (1.6 Rebuild)",
+      "steamId": "3779284077",
+      "version": "1.6.0.5"
+    },
+    {
+      "author": "Mlie",
+      "name": "Prisoners Should Fear Turrets",
+      "steamId": "2602436826",
+      "version": "1.7.0"
     },
     {
       "author": "ferny",
@@ -480,7 +552,7 @@
       "author": "Hatti, pkp24",
       "name": "QualityBuilder Unofficial 1.6",
       "steamId": "3512466087",
-      "version": "1.6.012"
+      "version": "1.6.013"
     },
     {
       "author": "mastertea",
@@ -495,10 +567,34 @@
       "version": null
     },
     {
+      "author": "Kothliim",
+      "name": "Realistic Planets 2",
+      "steamId": "3776715150",
+      "version": null
+    },
+    {
+      "author": "Uuugggg",
+      "name": "Replace Stuff - Continued",
+      "steamId": "3526354009",
+      "version": null
+    },
+    {
+      "author": "Torann",
+      "name": "Rim War",
+      "steamId": "2222935097",
+      "version": null
+    },
+    {
+      "author": "NachoToast",
+      "name": "Rimatomics Nukes Go Brrr",
+      "steamId": "3445411908",
+      "version": "1.5"
+    },
+    {
       "author": "Dubwise",
       "name": "Rimefeller",
       "steamId": "1321849735",
-      "version": "1.2.1634"
+      "version": "1.2.2086"
     },
     {
       "author": "Jaxe",
@@ -516,7 +612,7 @@
       "author": "RimWorld-CrowdControl",
       "name": "RimWorld CrowdControl",
       "steamId": "2865072319",
-      "version": null
+      "version": "1.6.5"
     },
     {
       "author": "kanboru",
@@ -552,18 +648,6 @@
       "author": "Krypt",
       "name": "RWLayout",
       "steamId": "2209393954",
-      "version": null
-    },
-    {
-      "author": "Kentington,  Thain,  SonicTHI",
-      "name": "Save Our Ship 2",
-      "steamId": "1909914131",
-      "version": null
-    },
-    {
-      "author": "xannihilusx",
-      "name": "Save Our Ship 2 - Orbital Bombardment",
-      "steamId": "3552172432",
       "version": null
     },
     {
@@ -609,6 +693,12 @@
       "version": null
     },
     {
+      "author": "ChaoticEnrico",
+      "name": "Smooth Terrain",
+      "steamId": "3502765685",
+      "version": null
+    },
+    {
       "author": "jptrrs",
       "name": "SpeakUp",
       "steamId": "2502518544",
@@ -618,6 +708,12 @@
       "author": "Indeed",
       "name": "Stack XXL",
       "steamId": "826366050",
+      "version": null
+    },
+    {
+      "author": "Pershonkey",
+      "name": "Start Date",
+      "steamId": "2991015129",
       "version": null
     },
     {
@@ -654,7 +750,7 @@
       "author": "ww9",
       "name": "Transport Pod MK2 (Continued)",
       "steamId": "2064607975",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "UNAGI",
@@ -666,7 +762,7 @@
       "author": "Mlie",
       "name": "Use This Instead",
       "steamId": "3396308787",
-      "version": "1.6.152"
+      "version": "1.7.0"
     },
     {
       "author": "Andromeda",
@@ -691,6 +787,18 @@
       "name": "Vanilla Apparel Expanded — Accessories",
       "steamId": "2521176396",
       "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk",
+      "name": "Vanilla Christmas Expanded",
+      "steamId": "3380695249",
+      "version": null
+    },
+    {
+      "author": "Oskar Potocki,  Kikohi",
+      "name": "Vanilla Christmas Expanded (Continued)",
+      "steamId": "2310043014",
+      "version": "1.7.0"
     },
     {
       "author": "Oskar Potocki,  Kikohi,  Helixien,  Sarg",
@@ -723,7 +831,7 @@
       "version": null
     },
     {
-      "author": "OskarPotocki,  Atlas,  Kikohi,  Sarg,  Sokyran",
+      "author": "OskarPotocki,  Taranchuk ,  Sarg,  Sokyran",
       "name": "Vanilla Furniture Expanded",
       "steamId": "1718190143",
       "version": null
@@ -777,6 +885,12 @@
       "version": "1.0.3"
     },
     {
+      "author": "ComradeAlexey",
+      "name": "Vanilla Research Panel - Queue",
+      "steamId": "3194207768",
+      "version": null
+    },
+    {
       "author": "Oskar Potocki,  Taranchuk",
       "name": "Vanilla Trading Expanded",
       "steamId": "2785616901",
@@ -804,7 +918,13 @@
       "author": "Smash Phil",
       "name": "Vehicle Framework",
       "steamId": "3014915404",
-      "version": "1.6.2144"
+      "version": "1.7.2537 rev31438"
+    },
+    {
+      "author": "NuanKi",
+      "name": "Vehicle Framework - Local Flight Systems",
+      "steamId": "3482176791",
+      "version": "2.1.0"
     },
     {
       "author": "Gunmar(グンマー)",
@@ -828,13 +948,13 @@
       "author": "Andreas Pardeike",
       "name": "Visual Exceptions",
       "steamId": "2538411704",
-      "version": "1.4.0.0"
+      "version": "1.5.1.0"
     },
     {
-      "author": "addvans",
-      "name": "WASDed Pawn",
-      "steamId": "3471835151",
-      "version": null
+      "author": "Adam Brown",
+      "name": "Vomit Rain",
+      "steamId": null,
+      "version": "1.0.0"
     },
     {
       "author": "Tiduin",

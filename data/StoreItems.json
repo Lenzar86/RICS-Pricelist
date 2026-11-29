@@ -3218,7 +3218,7 @@
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
-      "IsWearable": false,
+      "IsWearable": true,
       "Mod": "Core",
       "BasePrice": 151,
       "Category": "Apparel",
@@ -8428,7 +8428,7 @@
       "BasePrice": 250,
       "Category": "Books",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "AdrenalHeart": {
       "DefName": "AdrenalHeart",
@@ -8443,7 +8443,7 @@
       "BasePrice": 94,
       "Category": "Ghoul",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "CorrosiveHeart": {
       "DefName": "CorrosiveHeart",
@@ -8458,7 +8458,7 @@
       "BasePrice": 94,
       "Category": "Ghoul",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "MetalbloodHeart": {
       "DefName": "MetalbloodHeart",
@@ -8473,7 +8473,7 @@
       "BasePrice": 94,
       "Category": "Ghoul",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "RevenantVertebrae": {
       "DefName": "RevenantVertebrae",
@@ -8488,7 +8488,7 @@
       "BasePrice": 1895,
       "Category": "Bionic",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "HoldingPlatform": {
       "DefName": "HoldingPlatform",
@@ -8503,7 +8503,7 @@
       "BasePrice": 83,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "DirtCubeSculpture": {
       "DefName": "DirtCubeSculpture",
@@ -8518,7 +8518,7 @@
       "BasePrice": 18,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "StoneCubeSculpture": {
       "DefName": "StoneCubeSculpture",
@@ -8533,7 +8533,7 @@
       "BasePrice": 18,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SandCubeSculpture": {
       "DefName": "SandCubeSculpture",
@@ -8548,7 +8548,7 @@
       "BasePrice": 18,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ScrapCubeSculpture": {
       "DefName": "ScrapCubeSculpture",
@@ -8563,7 +8563,7 @@
       "BasePrice": 18,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ElectricInhibitor": {
       "DefName": "ElectricInhibitor",
@@ -8578,7 +8578,7 @@
       "BasePrice": 133,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShardInhibitor": {
       "DefName": "ShardInhibitor",
@@ -8593,7 +8593,7 @@
       "BasePrice": 430,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ProximityDetector": {
       "DefName": "ProximityDetector",
@@ -8608,7 +8608,7 @@
       "BasePrice": 64,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "FrenzyInducer": {
       "DefName": "FrenzyInducer",
@@ -8623,7 +8623,7 @@
       "BasePrice": 495,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SleepSuppressor": {
       "DefName": "SleepSuppressor",
@@ -8638,7 +8638,7 @@
       "BasePrice": 545,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Electroharvester": {
       "DefName": "Electroharvester",
@@ -8653,7 +8653,7 @@
       "BasePrice": 160,
       "Category": "Power",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "BioferriteShaper": {
       "DefName": "BioferriteShaper",
@@ -8668,7 +8668,7 @@
       "BasePrice": 199,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SerumCentrifuge": {
       "DefName": "SerumCentrifuge",
@@ -8683,7 +8683,7 @@
       "BasePrice": 725,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "BioferriteHarvester": {
       "DefName": "BioferriteHarvester",
@@ -8698,7 +8698,7 @@
       "BasePrice": 141,
       "Category": "Power",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShardBeacon": {
       "DefName": "ShardBeacon",
@@ -8713,7 +8713,7 @@
       "BasePrice": 425,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShardAnimalPulser": {
       "DefName": "ShardAnimalPulser",
@@ -8728,7 +8728,7 @@
       "BasePrice": 525,
       "Category": "Artifacts",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "BiomutationPulser": {
       "DefName": "BiomutationPulser",
@@ -8743,7 +8743,7 @@
       "BasePrice": 800,
       "Category": "Artifacts",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VoidsightSerum": {
       "DefName": "VoidsightSerum",
@@ -8758,7 +8758,7 @@
       "BasePrice": 60,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "MetalbloodSerum": {
       "DefName": "MetalbloodSerum",
@@ -8773,7 +8773,7 @@
       "BasePrice": 200,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "JuggernautSerum": {
       "DefName": "JuggernautSerum",
@@ -8788,7 +8788,7 @@
       "BasePrice": 200,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "MindNumbSerum": {
       "DefName": "MindNumbSerum",
@@ -8803,7 +8803,7 @@
       "BasePrice": 80,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Bioferrite": {
       "DefName": "Bioferrite",
@@ -8818,7 +8818,7 @@
       "BasePrice": 1,
       "Category": "Raw resources",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Leather_Dread": {
       "DefName": "Leather_Dread",
@@ -8833,7 +8833,7 @@
       "BasePrice": 3,
       "Category": "Leathers",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Shard": {
       "DefName": "Shard",
@@ -8848,7 +8848,7 @@
       "BasePrice": 400,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "RevenantSpine": {
       "DefName": "RevenantSpine",
@@ -8863,7 +8863,7 @@
       "BasePrice": 1000,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Meat_Twisted": {
       "DefName": "Meat_Twisted",
@@ -8878,7 +8878,7 @@
       "BasePrice": 1,
       "Category": "Meat",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "GoldenCube": {
       "DefName": "GoldenCube",
@@ -8893,7 +8893,7 @@
       "BasePrice": 1000000,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "MonolithFragment": {
       "DefName": "MonolithFragment",
@@ -8908,7 +8908,7 @@
       "BasePrice": 2000,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_CultistMask": {
       "DefName": "Apparel_CultistMask",
@@ -8923,7 +8923,7 @@
       "BasePrice": 60,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_CeremonialCultistMask": {
       "DefName": "Apparel_CeremonialCultistMask",
@@ -8938,7 +8938,7 @@
       "BasePrice": 54,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_DisruptorFlarePack": {
       "DefName": "Apparel_DisruptorFlarePack",
@@ -8953,7 +8953,7 @@
       "BasePrice": 80,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_PackTurret": {
       "DefName": "Apparel_PackTurret",
@@ -8968,7 +8968,7 @@
       "BasePrice": 235,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_ShardPsychicShockLance": {
       "DefName": "Apparel_ShardPsychicShockLance",
@@ -8983,7 +8983,7 @@
       "BasePrice": 510,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_ShardPsychicInsanityLance": {
       "DefName": "Apparel_ShardPsychicInsanityLance",
@@ -8998,7 +8998,7 @@
       "BasePrice": 530,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_BiomutationLance": {
       "DefName": "Apparel_BiomutationLance",
@@ -9013,7 +9013,7 @@
       "BasePrice": 850,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_LabCoat": {
       "DefName": "Apparel_LabCoat",
@@ -9028,7 +9028,7 @@
       "BasePrice": 158,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "HarbingerSeed": {
       "DefName": "HarbingerSeed",
@@ -9043,7 +9043,7 @@
       "BasePrice": 600,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Gun_HellcatRifle": {
       "DefName": "Gun_HellcatRifle",
@@ -9058,7 +9058,7 @@
       "BasePrice": 495,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Gun_Incinerator": {
       "DefName": "Gun_Incinerator",
@@ -9073,7 +9073,7 @@
       "BasePrice": 530,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "NerveSpiker": {
       "DefName": "NerveSpiker",
@@ -9088,7 +9088,7 @@
       "BasePrice": 62,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Map": {
       "DefName": "Map",
@@ -9133,7 +9133,7 @@
       "BasePrice": 110,
       "Category": "Ghoul",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "PilotAssistant": {
       "DefName": "PilotAssistant",
@@ -10438,7 +10438,7 @@
       "BasePrice": 495,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Gun_BeamRepeater_Unique": {
       "DefName": "Gun_BeamRepeater_Unique",
@@ -13438,7 +13438,7 @@
       "BasePrice": 40,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "FMBY_AnomalyEnergy_Green": {
       "DefName": "FMBY_AnomalyEnergy_Green",
@@ -13453,7 +13453,7 @@
       "BasePrice": 40,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "FMBY_AnomalyEnergy_Pink": {
       "DefName": "FMBY_AnomalyEnergy_Pink",
@@ -13468,7 +13468,7 @@
       "BasePrice": 40,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "FMBY_CuteStudent": {
       "DefName": "FMBY_CuteStudent",
@@ -13678,7 +13678,7 @@
       "BasePrice": 19705,
       "Category": "Power",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKVanometricPowerCell": {
       "DefName": "LKVanometricPowerCell",
@@ -13693,7 +13693,7 @@
       "BasePrice": 54665,
       "Category": "Special",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKGravcorePowerCell": {
       "DefName": "LKGravcorePowerCell",
@@ -13708,7 +13708,7 @@
       "BasePrice": 54665,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKWallHeater": {
       "DefName": "LKWallHeater",
@@ -13723,7 +13723,7 @@
       "BasePrice": 147,
       "Category": "Temperature",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKWallCooler": {
       "DefName": "LKWallCooler",
@@ -13738,7 +13738,7 @@
       "BasePrice": 147,
       "Category": "Temperature",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKSunWallLamp": {
       "DefName": "LKSunWallLamp",
@@ -13753,7 +13753,7 @@
       "BasePrice": 59,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKWallLamp": {
       "DefName": "LKWallLamp",
@@ -13768,7 +13768,7 @@
       "BasePrice": 157,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKForerunner_Metal": {
       "DefName": "LKForerunner_Metal",
@@ -13783,7 +13783,7 @@
       "BasePrice": 550,
       "Category": "Raw resources",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LKUberSteel": {
       "DefName": "LKUberSteel",
@@ -13798,7 +13798,7 @@
       "BasePrice": 550,
       "Category": "Raw resources",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "LWM_BigShelf": {
       "DefName": "LWM_BigShelf",
@@ -30746,7 +30746,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 169,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30761,7 +30761,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 87,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30776,7 +30776,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 44,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30791,7 +30791,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 169,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30806,7 +30806,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 44,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30821,7 +30821,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 89,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30836,7 +30836,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 89,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30851,7 +30851,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 49,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30866,7 +30866,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 24,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30881,7 +30881,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 89,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30896,7 +30896,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 44,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30911,7 +30911,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 69,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30926,7 +30926,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 34,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30941,7 +30941,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 69,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30956,7 +30956,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 34,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30971,7 +30971,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 24,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -30986,7 +30986,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 89,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31001,7 +31001,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 84,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31016,7 +31016,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 44,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31031,7 +31031,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 44,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31046,7 +31046,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 109,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31061,7 +31061,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 109,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31076,7 +31076,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 45,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -31114,7 +31114,7 @@
       "DefName": "Mech_CentipedeBlaster",
       "CustomName": "Centipede blaster",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31129,7 +31129,7 @@
       "DefName": "Mech_CentipedeGunner",
       "CustomName": "Centipede gunner",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31144,7 +31144,7 @@
       "DefName": "Mech_CentipedeBurner",
       "CustomName": "Centipede burner",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31159,7 +31159,7 @@
       "DefName": "Mech_Lancer",
       "CustomName": "Lancer",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31174,7 +31174,7 @@
       "DefName": "Mech_Scyther",
       "CustomName": "Scyther",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31189,7 +31189,7 @@
       "DefName": "Mech_Pikeman",
       "CustomName": "Pikeman",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31204,7 +31204,7 @@
       "DefName": "Mech_Termite",
       "CustomName": "Termite",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31294,7 +31294,7 @@
       "DefName": "Mech_Tunneler",
       "CustomName": "Tunneler",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31309,7 +31309,7 @@
       "DefName": "Mech_Militor",
       "CustomName": "Militor",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31324,7 +31324,7 @@
       "DefName": "Mech_Lifter",
       "CustomName": "Lifter",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31339,7 +31339,7 @@
       "DefName": "Mech_Constructoid",
       "CustomName": "Constructoid",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31354,7 +31354,7 @@
       "DefName": "Mech_Fabricor",
       "CustomName": "Fabricor",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31369,7 +31369,7 @@
       "DefName": "Mech_Agrihand",
       "CustomName": "Agrihand",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31384,7 +31384,7 @@
       "DefName": "Mech_Cleansweeper",
       "CustomName": "Cleansweeper",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31399,7 +31399,7 @@
       "DefName": "Mech_WarUrchin",
       "CustomName": "War urchin",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31414,7 +31414,7 @@
       "DefName": "Mech_Paramedic",
       "CustomName": "Paramedic",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31429,7 +31429,7 @@
       "DefName": "Mech_Legionary",
       "CustomName": "Legionary",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31444,7 +31444,7 @@
       "DefName": "Mech_Tesseron",
       "CustomName": "Tesseron",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31459,7 +31459,7 @@
       "DefName": "Mech_Scorcher",
       "CustomName": "Scorcher",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31474,22 +31474,22 @@
       "DefName": "Mech_Apocriton",
       "CustomName": "Apocriton",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Biotech",
-      "BasePrice": 1600,
+      "BasePrice": 1000000,
       "Category": "Mechs",
-      "Enabled": true,
+      "Enabled": false,
       "modactive": true
     },
     "Mech_Centurion": {
       "DefName": "Mech_Centurion",
       "CustomName": "Centurion",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31504,7 +31504,7 @@
       "DefName": "Mech_Warqueen",
       "CustomName": "War queen",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31519,7 +31519,7 @@
       "DefName": "Mech_Diabolus",
       "CustomName": "Diabolus",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -31648,7 +31648,7 @@
       "BasePrice": 123,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Gravcore": {
       "DefName": "Gravcore",
@@ -31714,7 +31714,7 @@
       "DefName": "Mech_Cyclops",
       "CustomName": "Cyclops",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -32666,7 +32666,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 169,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -32681,7 +32681,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 87,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -32696,7 +32696,7 @@
       "IsWearable": false,
       "Mod": "[sbz] Neat Storage",
       "BasePrice": 24,
-      "Category": "Storage",
+      "Category": "Furniture",
       "Enabled": true,
       "modactive": true
     },
@@ -33628,7 +33628,7 @@
       "BasePrice": 600,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "RotR_LongingRing": {
       "DefName": "RotR_LongingRing",
@@ -33664,7 +33664,7 @@
       "DefName": "Mech_Surrogate",
       "CustomName": "Surrogate",
       "HasQuantityLimit": true,
-      "QuantityLimit": 5,
+      "QuantityLimit": 1,
       "LimitMode": "OneStack",
       "IsUsable": false,
       "IsEquippable": false,
@@ -37558,7 +37558,7 @@
       "BasePrice": 1200,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechNose": {
       "DefName": "SoSArchotechNose",
@@ -37573,7 +37573,7 @@
       "BasePrice": 1200,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechJaw": {
       "DefName": "SoSArchotechJaw",
@@ -37588,7 +37588,7 @@
       "BasePrice": 1200,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechHeart": {
       "DefName": "SoSArchotechHeart",
@@ -37603,7 +37603,7 @@
       "BasePrice": 2800,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechLung": {
       "DefName": "SoSArchotechLung",
@@ -37618,7 +37618,7 @@
       "BasePrice": 2800,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechStomach": {
       "DefName": "SoSArchotechStomach",
@@ -37633,7 +37633,7 @@
       "BasePrice": 2800,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechKidney": {
       "DefName": "SoSArchotechKidney",
@@ -37648,7 +37648,7 @@
       "BasePrice": 1200,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechLiver": {
       "DefName": "SoSArchotechLiver",
@@ -37663,7 +37663,7 @@
       "BasePrice": 1200,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechSpine": {
       "DefName": "SoSArchotechSpine",
@@ -37678,7 +37678,7 @@
       "BasePrice": 2800,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSArchotechSkin": {
       "DefName": "SoSArchotechSkin",
@@ -37693,7 +37693,7 @@
       "BasePrice": 2800,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSPsychicPredictor": {
       "DefName": "SoSPsychicPredictor",
@@ -37708,7 +37708,7 @@
       "BasePrice": 1400,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSPsychicManipulator": {
       "DefName": "SoSPsychicManipulator",
@@ -37723,7 +37723,7 @@
       "BasePrice": 2000,
       "Category": "Archotech",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archocat": {
       "DefName": "Archocat",
@@ -37738,7 +37738,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archomutt": {
       "DefName": "Archomutt",
@@ -37753,7 +37753,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archojerboa": {
       "DefName": "Archojerboa",
@@ -37768,7 +37768,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archoffalo": {
       "DefName": "Archoffalo",
@@ -37783,7 +37783,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archolope": {
       "DefName": "Archolope",
@@ -37798,7 +37798,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archothrumbo": {
       "DefName": "Archothrumbo",
@@ -37813,7 +37813,7 @@
       "BasePrice": 10000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archotortoise": {
       "DefName": "Archotortoise",
@@ -37828,7 +37828,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "EggArchotortoiseFertilized": {
       "DefName": "EggArchotortoiseFertilized",
@@ -37843,7 +37843,7 @@
       "BasePrice": 200,
       "Category": "Eggs (fert.)",
       "Enabled": false,
-      "modactive": true
+      "modactive": false
     },
     "EggArchotortoiseUnrtilized": {
       "DefName": "EggArchotortoiseUnrtilized",
@@ -37858,7 +37858,7 @@
       "BasePrice": 25,
       "Category": "Eggs (unfert.)",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archopanda": {
       "DefName": "Archopanda",
@@ -37873,7 +37873,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archostrich": {
       "DefName": "Archostrich",
@@ -37888,7 +37888,7 @@
       "BasePrice": 3000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "EggArchostrichFertilized": {
       "DefName": "EggArchostrichFertilized",
@@ -37903,7 +37903,7 @@
       "BasePrice": 200,
       "Category": "Eggs (fert.)",
       "Enabled": false,
-      "modactive": true
+      "modactive": false
     },
     "EggArchostrichUnfertilized": {
       "DefName": "EggArchostrichUnfertilized",
@@ -37918,7 +37918,7 @@
       "BasePrice": 25,
       "Category": "Eggs (unfert.)",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Archospider": {
       "DefName": "Archospider",
@@ -37933,7 +37933,7 @@
       "BasePrice": 2000,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Astromite": {
       "DefName": "Astromite",
@@ -37948,7 +37948,7 @@
       "BasePrice": 100,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Stellapede": {
       "DefName": "Stellapede",
@@ -37963,7 +37963,7 @@
       "BasePrice": 200,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Cosmopillar": {
       "DefName": "Cosmopillar",
@@ -37978,7 +37978,7 @@
       "BasePrice": 500,
       "Category": "Animals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Holodeck_Basic": {
       "DefName": "Holodeck_Basic",
@@ -37993,7 +37993,7 @@
       "BasePrice": 645,
       "Category": "Recreation",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Holodeck_Standard": {
       "DefName": "Holodeck_Standard",
@@ -38008,7 +38008,7 @@
       "BasePrice": 1125,
       "Category": "Recreation",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Holodeck_AI": {
       "DefName": "Holodeck_AI",
@@ -38023,7 +38023,7 @@
       "BasePrice": 5230,
       "Category": "Recreation",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "TelescopeSpace": {
       "DefName": "TelescopeSpace",
@@ -38038,7 +38038,7 @@
       "BasePrice": 300,
       "Category": "Recreation",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipChunkSalvage": {
       "DefName": "ShipChunkSalvage",
@@ -38053,7 +38053,7 @@
       "BasePrice": 1055,
       "Category": "Special",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Ship_ComputerCore": {
       "DefName": "Ship_ComputerCore",
@@ -38068,7 +38068,7 @@
       "BasePrice": 5845,
       "Category": "Buildings",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipCapacitorSmall": {
       "DefName": "ShipCapacitorSmall",
@@ -38083,7 +38083,7 @@
       "BasePrice": 345,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SpaceCrib": {
       "DefName": "SpaceCrib",
@@ -38098,7 +38098,7 @@
       "BasePrice": 325,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Ship_AvatarCasket": {
       "DefName": "Ship_AvatarCasket",
@@ -38113,7 +38113,7 @@
       "BasePrice": 1945,
       "Category": "Buildings",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "WallSunLampSoS": {
       "DefName": "WallSunLampSoS",
@@ -38128,7 +38128,7 @@
       "BasePrice": 58,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPBomberHeavy": {
       "DefName": "ShipBPBomberHeavy",
@@ -38143,7 +38143,7 @@
       "BasePrice": 250,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCargoFirefly": {
       "DefName": "ShipBPCargoFirefly",
@@ -38158,7 +38158,7 @@
       "BasePrice": 2000,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvette": {
       "DefName": "ShipBPCorvette",
@@ -38173,7 +38173,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteGunship": {
       "DefName": "ShipBPCorvetteGunship",
@@ -38188,7 +38188,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteTorpedo": {
       "DefName": "ShipBPCorvetteTorpedo",
@@ -38203,7 +38203,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteWinged": {
       "DefName": "ShipBPCorvetteWinged",
@@ -38218,7 +38218,7 @@
       "BasePrice": 2000,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPFrigateArcher": {
       "DefName": "ShipBPFrigateArcher",
@@ -38233,7 +38233,7 @@
       "BasePrice": 750,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPFrigateWinged": {
       "DefName": "ShipBPFrigateWinged",
@@ -38248,7 +38248,7 @@
       "BasePrice": 750,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteMartian": {
       "DefName": "ShipBPCorvetteMartian",
@@ -38263,7 +38263,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPTransportSmall": {
       "DefName": "ShipBPTransportSmall",
@@ -38278,7 +38278,7 @@
       "BasePrice": 250,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPExplorationVessel": {
       "DefName": "ShipBPExplorationVessel",
@@ -38293,7 +38293,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteArrowhead": {
       "DefName": "ShipBPCorvetteArrowhead",
@@ -38308,7 +38308,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPFrigateIronclad": {
       "DefName": "ShipBPFrigateIronclad",
@@ -38323,7 +38323,7 @@
       "BasePrice": 750,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCorvetteArdent": {
       "DefName": "ShipBPCorvetteArdent",
@@ -38338,7 +38338,7 @@
       "BasePrice": 2000,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPMiningRig": {
       "DefName": "ShipBPMiningRig",
@@ -38353,7 +38353,7 @@
       "BasePrice": 500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPDestroyer": {
       "DefName": "ShipBPDestroyer",
@@ -38368,7 +38368,7 @@
       "BasePrice": 4000,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipBPCruiserThor": {
       "DefName": "ShipBPCruiserThor",
@@ -38383,7 +38383,7 @@
       "BasePrice": 1500,
       "Category": "Ship blueprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchotechUplink": {
       "DefName": "ArchotechUplink",
@@ -38398,7 +38398,7 @@
       "BasePrice": 2580,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipArchotechPillarA": {
       "DefName": "ShipArchotechPillarA",
@@ -38413,7 +38413,7 @@
       "BasePrice": 5045,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipArchotechPillarB": {
       "DefName": "ShipArchotechPillarB",
@@ -38428,7 +38428,7 @@
       "BasePrice": 5045,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipArchotechPillarC": {
       "DefName": "ShipArchotechPillarC",
@@ -38443,7 +38443,7 @@
       "BasePrice": 5045,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipArchotechPillarD": {
       "DefName": "ShipArchotechPillarD",
@@ -38458,7 +38458,7 @@
       "BasePrice": 5045,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Weapon_GrenadeMechanite": {
       "DefName": "Weapon_GrenadeMechanite",
@@ -38473,7 +38473,7 @@
       "BasePrice": 1005,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchoRecycler": {
       "DefName": "ArchoRecycler",
@@ -38488,7 +38488,7 @@
       "BasePrice": 5100,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArcholifePod": {
       "DefName": "ArcholifePod",
@@ -38503,7 +38503,7 @@
       "BasePrice": 1000,
       "Category": "Items",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchotechRepairGel": {
       "DefName": "ArchotechRepairGel",
@@ -38518,7 +38518,7 @@
       "BasePrice": 500,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchotechMechaniteCore": {
       "DefName": "ArchotechMechaniteCore",
@@ -38533,7 +38533,7 @@
       "BasePrice": 4000,
       "Category": "Items",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchotechPsychicCore": {
       "DefName": "ArchotechPsychicCore",
@@ -38548,7 +38548,7 @@
       "BasePrice": 4000,
       "Category": "Items",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ArchotechExoticParticles": {
       "DefName": "ArchotechExoticParticles",
@@ -38563,7 +38563,7 @@
       "BasePrice": 100,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipTorpedo_HighExplosive": {
       "DefName": "ShipTorpedo_HighExplosive",
@@ -38578,7 +38578,7 @@
       "BasePrice": 260,
       "Category": "Torpedoes",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipTorpedo_EMP": {
       "DefName": "ShipTorpedo_EMP",
@@ -38593,7 +38593,7 @@
       "BasePrice": 260,
       "Category": "Torpedoes",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShipTorpedo_Antimatter": {
       "DefName": "ShipTorpedo_Antimatter",
@@ -38608,7 +38608,7 @@
       "BasePrice": 1500,
       "Category": "Torpedoes",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ShuttleFuelPods": {
       "DefName": "ShuttleFuelPods",
@@ -38623,7 +38623,7 @@
       "BasePrice": 1,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "WeatherCancelDevice": {
       "DefName": "WeatherCancelDevice",
@@ -38638,7 +38638,7 @@
       "BasePrice": 1200,
       "Category": "Artifacts",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "SoSEntanglementManifold": {
       "DefName": "SoSEntanglementManifold",
@@ -38653,7 +38653,7 @@
       "BasePrice": 4000,
       "Category": "Items",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "HullFoam": {
       "DefName": "HullFoam",
@@ -38668,7 +38668,7 @@
       "BasePrice": 20,
       "Category": "Items",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitBody": {
       "DefName": "Apparel_SpaceSuitBody",
@@ -38683,7 +38683,7 @@
       "BasePrice": 520,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitBodyChild": {
       "DefName": "Apparel_SpaceSuitBodyChild",
@@ -38698,7 +38698,7 @@
       "BasePrice": 275,
       "Category": "Children's Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitHelmet": {
       "DefName": "Apparel_SpaceSuitHelmet",
@@ -38713,7 +38713,7 @@
       "BasePrice": 300,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitHelmetChild": {
       "DefName": "Apparel_SpaceSuitHelmetChild",
@@ -38728,7 +38728,7 @@
       "BasePrice": 177,
       "Category": "Children's Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitBodyHeavy": {
       "DefName": "Apparel_SpaceSuitBodyHeavy",
@@ -38743,7 +38743,7 @@
       "BasePrice": 2270,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitHelmetHeavy": {
       "DefName": "Apparel_SpaceSuitHelmetHeavy",
@@ -38758,7 +38758,7 @@
       "BasePrice": 700,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitBodyHeavyPrestige": {
       "DefName": "Apparel_SpaceSuitBodyHeavyPrestige",
@@ -38773,7 +38773,7 @@
       "BasePrice": 2825,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSuitHelmetHeavyPrestige": {
       "DefName": "Apparel_SpaceSuitHelmetHeavyPrestige",
@@ -38788,7 +38788,7 @@
       "BasePrice": 1025,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_SpaceSurvivalBelt": {
       "DefName": "Apparel_SpaceSurvivalBelt",
@@ -38803,7 +38803,7 @@
       "BasePrice": 107,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "RawVanoroot": {
       "DefName": "RawVanoroot",
@@ -38818,7 +38818,7 @@
       "BasePrice": 1,
       "Category": "Vegetarian",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "TN_RadioReceiver": {
       "DefName": "TN_RadioReceiver",
@@ -38924,6 +38924,1716 @@
       "Category": "Drugs",
       "Enabled": true,
       "modactive": false
+    },
+    "RICS_PersonalFootlocker": {
+      "DefName": "RICS_PersonalFootlocker",
+      "CustomName": "RICS footlocker",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[CAP] RICS Personal Storage",
+      "BasePrice": 210,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "RICS_PersonalCyberChest": {
+      "DefName": "RICS_PersonalCyberChest",
+      "CustomName": "RICS cyber chest",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "[CAP] RICS Personal Storage",
+      "BasePrice": 1045,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "AA_OcularCactus": {
+      "DefName": "AA_OcularCactus",
+      "CustomName": "Ocular cactus",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Alpha Animals",
+      "BasePrice": 250,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelShamanNecklaceA": {
+      "DefName": "LisaWestern_ApparelShamanNecklaceA",
+      "CustomName": "Shaman Necklace A",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 37,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelShamanNecklaceB": {
+      "DefName": "LisaWestern_ApparelShamanNecklaceB",
+      "CustomName": "Shaman Necklace B",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 39,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelSheriffStarBadgeGold": {
+      "DefName": "LisaWestern_ApparelSheriffStarBadgeGold",
+      "CustomName": "Sheriff Star Badge Gold",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 29,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelSheriffStarBadgeSilver": {
+      "DefName": "LisaWestern_ApparelSheriffStarBadgeSilver",
+      "CustomName": "Sheriff Star Badge Silver",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 49,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinDress": {
+      "DefName": "LisaWestern_ApparelBuckSkinDress",
+      "CustomName": "Buckskin Dress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 139,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinShirt": {
+      "DefName": "LisaWestern_ApparelBuckSkinShirt",
+      "CustomName": "Buckskin Shirt",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 97,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelCowboyBandana": {
+      "DefName": "LisaWestern_ApparelCowboyBandana",
+      "CustomName": "Cowboy Bandana",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 34,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelCowboyNeck": {
+      "DefName": "LisaWestern_ApparelCowboyNeck",
+      "CustomName": "Cowboy Neckerchief",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 34,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFarmerDress": {
+      "DefName": "LisaWestern_ApparelFarmerDress",
+      "CustomName": "Farmer's Dress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 142,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFarmerOverall": {
+      "DefName": "LisaWestern_ApparelFarmerOverall",
+      "CustomName": "Farmer's Overall",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 149,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFarmerShirt": {
+      "DefName": "LisaWestern_ApparelFarmerShirt",
+      "CustomName": "Farmer Shirt",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 95,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFringedLeatherJacket": {
+      "DefName": "LisaWestern_ApparelFringedLeatherJacket",
+      "CustomName": "Fringed Leather Jacket",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 154,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFurVest": {
+      "DefName": "LisaWestern_ApparelFurVest",
+      "CustomName": "Fur Vest",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 95,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelPoncho": {
+      "DefName": "LisaWestern_ApparelPoncho",
+      "CustomName": "Poncho",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 125,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelRawHideShirt": {
+      "DefName": "LisaWestern_ApparelRawHideShirt",
+      "CustomName": "Raw Hide Shirt",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 107,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelRuggedClothVest": {
+      "DefName": "LisaWestern_ApparelRuggedClothVest",
+      "CustomName": "Rugged Cloth Vest",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 75,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelRuggedLeatherVest": {
+      "DefName": "LisaWestern_ApparelRuggedLeatherVest",
+      "CustomName": "Rugged Leather Vest",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 75,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelSaloonDress": {
+      "DefName": "LisaWestern_ApparelSaloonDress",
+      "CustomName": "Saloon Dress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 192,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelApron": {
+      "DefName": "LisaWestern_ApparelApron",
+      "CustomName": "Apron",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 65,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinPants": {
+      "DefName": "LisaWestern_ApparelBuckSkinPants",
+      "CustomName": "Buckskin Pants",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 96,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelGunslingerPants": {
+      "DefName": "LisaWestern_ApparelGunslingerPants",
+      "CustomName": "Gunslinger Pants",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 111,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelProspectorPants": {
+      "DefName": "LisaWestern_ApparelProspectorPants",
+      "CustomName": "Prospector Pants",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 97,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelRawHidePants": {
+      "DefName": "LisaWestern_ApparelRawHidePants",
+      "CustomName": "Raw HidePants",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 94,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinDressChild": {
+      "DefName": "LisaWestern_ApparelBuckSkinDressChild",
+      "CustomName": "Child Buckskin Dress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 85,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinShirtChild": {
+      "DefName": "LisaWestern_ApparelBuckSkinShirtChild",
+      "CustomName": "Child Buckskin Shirt",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 65,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelPonchoChild": {
+      "DefName": "LisaWestern_ApparelPonchoChild",
+      "CustomName": "Child Poncho",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 84,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBuckSkinPantsChild": {
+      "DefName": "LisaWestern_ApparelBuckSkinPantsChild",
+      "CustomName": "Child Buckskin Pants",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 65,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelBanditMask": {
+      "DefName": "LisaWestern_ApparelBanditMask",
+      "CustomName": "Bandit Mask",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 34,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelCowboyHat": {
+      "DefName": "LisaWestern_ApparelCowboyHat",
+      "CustomName": "Cowboy Hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 74,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFeatheredHeaddress": {
+      "DefName": "LisaWestern_ApparelFeatheredHeaddress",
+      "CustomName": "Feathered Headdress",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 125,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFeatherHairClips": {
+      "DefName": "LisaWestern_ApparelFeatherHairClips",
+      "CustomName": "Feather Hair Clips",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 35,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelFurHat": {
+      "DefName": "LisaWestern_ApparelFurHat",
+      "CustomName": "Fur Hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 55,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelLeatherHat": {
+      "DefName": "LisaWestern_ApparelLeatherHat",
+      "CustomName": "Leather Hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 55,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelMiniTopHat": {
+      "DefName": "LisaWestern_ApparelMiniTopHat",
+      "CustomName": "Mini Top Hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 67,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelPrairieBonnet": {
+      "DefName": "LisaWestern_ApparelPrairieBonnet",
+      "CustomName": "Prairie Bonnet",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 45,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "LisaWestern_ApparelSombrero": {
+      "DefName": "LisaWestern_ApparelSombrero",
+      "CustomName": "Sombrero",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Lisa's Western Apparel",
+      "BasePrice": 87,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "GR_EldritchGenetic": {
+      "DefName": "GR_EldritchGenetic",
+      "CustomName": "Eldritch genome",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 750,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 250,
+      "Category": "Genetic materials (tiers 2 and 3)",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchChickenEggUnfertilized": {
+      "DefName": "GR_EldritchChickenEggUnfertilized",
+      "CustomName": "Chicken of Mi-go egg (unfert.)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 9,
+      "Category": "Eggs (unfert.)",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchChickenEggFertilized": {
+      "DefName": "GR_EldritchChickenEggFertilized",
+      "CustomName": "Chicken of Mi-go egg (fert.)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 9,
+      "Category": "Eggs (fert.)",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchReptileEggUnfertilized": {
+      "DefName": "GR_EldritchReptileEggUnfertilized",
+      "CustomName": "Snake of Yig egg (unfert.)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 9,
+      "Category": "Eggs (unfert.)",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchReptileEggFertilized": {
+      "DefName": "GR_EldritchReptileEggFertilized",
+      "CustomName": "Snake of Yig egg (fert.)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 9,
+      "Category": "Eggs (fert.)",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchMilk": {
+      "DefName": "GR_EldritchMilk",
+      "CustomName": "Eldritch milk",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1,
+      "Category": "Animal products",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_DarkYoungWoodLog": {
+      "DefName": "GR_DarkYoungWoodLog",
+      "CustomName": "Eldritch wood",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 2,
+      "Category": "Weapon",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchInsectJelly": {
+      "DefName": "GR_EldritchInsectJelly",
+      "CustomName": "Eldritch insect jelly",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 10,
+      "Category": "Animal products",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchWool": {
+      "DefName": "GR_EldritchWool",
+      "CustomName": "Eldritch wool",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1000,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 3,
+      "Category": "Wools",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_Shiftskin": {
+      "DefName": "GR_Shiftskin",
+      "CustomName": "Formless boomalope shiftskin",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 8,
+      "Category": "Leathers",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_ROM_RawCHFood_FormlessMeat": {
+      "DefName": "GR_ROM_RawCHFood_FormlessMeat",
+      "CustomName": "Formless spawn meat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 2,
+      "Category": "Meat",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchBear": {
+      "DefName": "GR_EldritchBear",
+      "CustomName": "Bear young",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1400,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchBoomalope": {
+      "DefName": "GR_EldritchBoomalope",
+      "CustomName": "Formless boomalope of Tsathoggua",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1400,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchChicken": {
+      "DefName": "GR_EldritchChicken",
+      "CustomName": "Chicken of Mi-go",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1400,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchInsectoid": {
+      "DefName": "GR_EldritchInsectoid",
+      "CustomName": "Armoured chthonian larva",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1350,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchMuffalo": {
+      "DefName": "GR_EldritchMuffalo",
+      "CustomName": "Star vampire muffalo",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1700,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchReptile": {
+      "DefName": "GR_EldritchReptile",
+      "CustomName": "Snake of Yig",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 800,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchThrumbo": {
+      "DefName": "GR_EldritchThrumbo",
+      "CustomName": "Cthrumbo",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 4400,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_EldritchWolf": {
+      "DefName": "GR_EldritchWolf",
+      "CustomName": "Wolf-Sothoth",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 2100,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "GR_Cathulhu": {
+      "DefName": "GR_Cathulhu",
+      "CustomName": "Cathulhu",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Genetics Expanded",
+      "BasePrice": 1500,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": false
+    },
+    "VCE_FestiveFeastTable": {
+      "DefName": "VCE_FestiveFeastTable",
+      "CustomName": "Festive feast table",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 360,
+      "Category": "Misc",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Eggnog": {
+      "DefName": "VCE_Eggnog",
+      "CustomName": "Eggnog",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 15,
+      "Category": "Drugs",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityBaby": {
+      "DefName": "VCE_FestivityBaby",
+      "CustomName": "Festivity baby",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 165,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityFather": {
+      "DefName": "VCE_FestivityFather",
+      "CustomName": "Festivity father",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityMother": {
+      "DefName": "VCE_FestivityMother",
+      "CustomName": "Festivity mother",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityDonkey": {
+      "DefName": "VCE_FestivityDonkey",
+      "CustomName": "Festivity donkey",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityOx": {
+      "DefName": "VCE_FestivityOx",
+      "CustomName": "Festivity ox",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivitySheep": {
+      "DefName": "VCE_FestivitySheep",
+      "CustomName": "Festivity sheep",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityShepherd": {
+      "DefName": "VCE_FestivityShepherd",
+      "CustomName": "Festivity shepherd",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityHunter": {
+      "DefName": "VCE_FestivityHunter",
+      "CustomName": "Festivity hunter",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestivityKing": {
+      "DefName": "VCE_FestivityKing",
+      "CustomName": "Festivity king",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FairyLamps": {
+      "DefName": "VCE_FairyLamps",
+      "CustomName": "Fairy lamps",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 39,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestiveJukebox": {
+      "DefName": "VCE_FestiveJukebox",
+      "CustomName": "Festive jukebox",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 310,
+      "Category": "Recreation",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_GrandFestiveTree": {
+      "DefName": "VCE_GrandFestiveTree",
+      "CustomName": "Grand festive tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 500,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Turret_Snowthrower": {
+      "DefName": "VCE_Turret_Snowthrower",
+      "CustomName": "Snowthrower",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 270,
+      "Category": "Security",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_SnowSculpture": {
+      "DefName": "VCE_SnowSculpture",
+      "CustomName": "Snow sculpture",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 75,
+      "Category": "Art",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_StandingFestiveTree": {
+      "DefName": "VCE_StandingFestiveTree",
+      "CustomName": "Standing festive tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 39,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_MilkAndCookies": {
+      "DefName": "VCE_MilkAndCookies",
+      "CustomName": "Milk and cookies",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 200,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 40,
+      "Category": "Meals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestiveCracker": {
+      "DefName": "VCE_FestiveCracker",
+      "CustomName": "Festive cracker",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 200,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 2,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_HotCocoa": {
+      "DefName": "VCE_HotCocoa",
+      "CustomName": "Hot cocoa",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 200,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 3,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Gingerbread": {
+      "DefName": "VCE_Gingerbread",
+      "CustomName": "Gingerbread",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 2,
+      "Category": "Vegetarian",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Snow": {
+      "DefName": "VCE_Snow",
+      "CustomName": "Snow",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 3000,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 1,
+      "Category": "Raw resources",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Toy_Cloth": {
+      "DefName": "VCE_Toy_Cloth",
+      "CustomName": "Plushie toy",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 65,
+      "Category": "Misc",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Toy_Metal": {
+      "DefName": "VCE_Toy_Metal",
+      "CustomName": "Metal toy",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 65,
+      "Category": "Misc",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Toy_Wooden": {
+      "DefName": "VCE_Toy_Wooden",
+      "CustomName": "Wooden toy",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 65,
+      "Category": "Misc",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Apparel_WarmHat": {
+      "DefName": "VCE_Apparel_WarmHat",
+      "CustomName": "Warm hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 76,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Apparel_WarmJacket": {
+      "DefName": "VCE_Apparel_WarmJacket",
+      "CustomName": "Warm jacket",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 315,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestiveRug_Medium": {
+      "DefName": "VCE_FestiveRug_Medium",
+      "CustomName": "Festive rug (medium)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 154,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_FestiveRug_Broad": {
+      "DefName": "VCE_FestiveRug_Broad",
+      "CustomName": "Festive rug (broad)",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 230,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Megareindeer": {
+      "DefName": "VCE_Megareindeer",
+      "CustomName": "Megareindeer",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded",
+      "BasePrice": 700,
+      "Category": "Animals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ChristmasTreeBase": {
+      "DefName": "ChristmasTreeBase",
+      "CustomName": "White christmas tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded (Continued)",
+      "BasePrice": 59,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ChristmasTreeB": {
+      "DefName": "ChristmasTreeB",
+      "CustomName": "Red christmas tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded (Continued)",
+      "BasePrice": 59,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ChristmasTreeC": {
+      "DefName": "ChristmasTreeC",
+      "CustomName": "Yellow christmas tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded (Continued)",
+      "BasePrice": 59,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ChristmasTreeD": {
+      "DefName": "ChristmasTreeD",
+      "CustomName": "Blue christmas tree",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded (Continued)",
+      "BasePrice": 59,
+      "Category": "Furniture",
+      "Enabled": true,
+      "modactive": true
+    },
+    "Eggnog": {
+      "DefName": "Eggnog",
+      "CustomName": "Eggnog",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Christmas Expanded (Continued)",
+      "BasePrice": 10,
+      "Category": "Drugs",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_SantaHat": {
+      "DefName": "EM_SantaHat",
+      "CustomName": "Santa hat",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 54,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_CandyCanes": {
+      "DefName": "EM_CandyCanes",
+      "CustomName": "Candy cane",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 5,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_ChristmasCookies": {
+      "DefName": "EM_ChristmasCookies",
+      "CustomName": "Christmas cookies",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 1,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_Garrapinada": {
+      "DefName": "EM_Garrapinada",
+      "CustomName": "Garrapiñada",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 1,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_FruitSalad": {
+      "DefName": "EM_FruitSalad",
+      "CustomName": "Fruit salad",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 1,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_Mantecol": {
+      "DefName": "EM_Mantecol",
+      "CustomName": "Peanut bar",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 1,
+      "Category": "Foods",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftSmall_Christmas": {
+      "DefName": "EM_GiftSmall_Christmas",
+      "CustomName": "Christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 50,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 200,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftSmall_Materials": {
+      "DefName": "EM_GiftSmall_Materials",
+      "CustomName": "Christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 50,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 200,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftSmall_Tresaure": {
+      "DefName": "EM_GiftSmall_Tresaure",
+      "CustomName": "Christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 50,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 200,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftSmall_Food": {
+      "DefName": "EM_GiftSmall_Food",
+      "CustomName": "Christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 50,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 200,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftSmall_Drugs": {
+      "DefName": "EM_GiftSmall_Drugs",
+      "CustomName": "Christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 50,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 200,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftLarge_Christmas": {
+      "DefName": "EM_GiftLarge_Christmas",
+      "CustomName": "Large christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 30,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 800,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftLarge_Materials": {
+      "DefName": "EM_GiftLarge_Materials",
+      "CustomName": "Large christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 30,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 800,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftLarge_Tresaure": {
+      "DefName": "EM_GiftLarge_Tresaure",
+      "CustomName": "Large christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 30,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 800,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftLarge_Supplies": {
+      "DefName": "EM_GiftLarge_Supplies",
+      "CustomName": "Large christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 30,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 800,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GiftLarge_Drugs": {
+      "DefName": "EM_GiftLarge_Drugs",
+      "CustomName": "Large christmas gift",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 30,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 800,
+      "Category": "Items",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_ChristmasComponent": {
+      "DefName": "EM_ChristmasComponent",
+      "CustomName": "Christmas component",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1000,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 32,
+      "Category": "Manufactured",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_CandyWood": {
+      "DefName": "EM_CandyWood",
+      "CustomName": "Candycane wood",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 750,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 2,
+      "Category": "Weapon",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_GingerbreadPlates": {
+      "DefName": "EM_GingerbreadPlates",
+      "CustomName": "Gingerbread plates",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 750,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 2,
+      "Category": "Christmas resources",
+      "Enabled": true,
+      "modactive": true
+    },
+    "EM_ChristmasFabric": {
+      "DefName": "EM_ChristmasFabric",
+      "CustomName": "Christmas fabric",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1500,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Expanded Materials - Christmas",
+      "BasePrice": 7,
+      "Category": "Textiles",
+      "Enabled": true,
+      "modactive": true
     }
   }
 }

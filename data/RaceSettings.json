@@ -12,39 +12,9 @@
     "AllowedGenders": {
       "AllowMale": true,
       "AllowFemale": true,
-      "AllowOther": true
+      "AllowOther": false
     },
-    "XenotypePrices": {
-      "Baseliner": 1750.0,
-      "Dirtmole": 1750.0,
-      "Genie": 1750.0,
-      "Hussar": 2187.5,
-      "Sanguophage": 5687.5,
-      "Neanderthal": 1750.0,
-      "Pigskin": 1750.0,
-      "Impid": 2625.0,
-      "Waster": 2187.5,
-      "Yttakin": 1750.0,
-      "Highmate": 1750.0,
-      "Starjack": 1750.0,
-      "Gremlin": 1750.0,
-      "HBX_Highborn": 1750.0
-    },
-    "EnabledXenotypes": {
-      "Baseliner": true,
-      "Dirtmole": true,
-      "Genie": true,
-      "Hussar": true,
-      "Sanguophage": true,
-      "Neanderthal": true,
-      "Pigskin": true,
-      "Impid": true,
-      "Waster": true,
-      "Yttakin": true,
-      "Highmate": true,
-      "Starjack": true,
-      "Gremlin": true,
-      "HBX_Highborn": false
-    }
+    "XenotypePrices": {},
+    "EnabledXenotypes": {}
   }
 }
