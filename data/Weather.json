@@ -308,7 +308,7 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vomit Rain",
-    "modactive": true,
+    "modactive": false,
     "Version": 2
   },
   "IRBM_NuclearWinter_Weather": {
@@ -332,7 +332,19 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Christmas Expanded",
-    "modactive": true,
+    "modactive": false,
+    "Version": 2
+  },
+  "AO_Sandstorm": {
+    "DefName": "AO_Sandstorm",
+    "Label": "sandstorm",
+    "Description": "Sandstorms reduce the accuracy of ranged weapons, slow people down, and get sand everywhere.\n<i><color=#66E0E4FF>Atmosphere Overhaul</color></i>",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Atmosphere Overhaul",
+    "modactive": false,
     "Version": 2
   }
 }

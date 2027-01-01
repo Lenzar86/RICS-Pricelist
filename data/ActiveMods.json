@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-29T13:11:58.0321550Z",
-  "totalActiveMods": 161,
+  "exportedAt": "2027-01-01T15:58:36.4039054Z",
+  "totalActiveMods": 165,
   "mods": [
     {
       "author": "Captolamia",
@@ -18,7 +18,7 @@
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.57.0"
+      "version": "1.59.0"
     },
     {
       "author": "Captolamia",
@@ -105,10 +105,22 @@
       "version": null
     },
     {
+      "author": "Amnabi",
+      "name": "Amnabi's Flags (Continued)",
+      "steamId": "2592638428",
+      "version": "1.7.2"
+    },
+    {
       "author": "Argón",
       "name": "Argonic Core",
       "steamId": "2944251509",
       "version": "1.6.2"
+    },
+    {
+      "author": "Kikohi,  Sarg",
+      "name": "Better ground-penetrating scanner",
+      "steamId": "3203274131",
+      "version": null
     },
     {
       "author": "Epicguru (James B)",
@@ -168,7 +180,7 @@
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
-      "version": "3.4.9.0"
+      "version": "3.4.11.0"
     },
     {
       "author": "void",
@@ -201,10 +213,34 @@
       "version": null
     },
     {
+      "author": "Dysphorid",
+      "name": "D-Music",
+      "steamId": "3501435888",
+      "version": null
+    },
+    {
+      "author": "Georodin",
+      "name": "DDI - Deep Drill Indicator",
+      "steamId": "2566736688",
+      "version": null
+    },
+    {
       "author": "Dalgamor",
       "name": "DLG. Genderless Royal apparel",
       "steamId": "3640132931",
       "version": null
+    },
+    {
+      "author": "Ketschbopp",
+      "name": "Dominion",
+      "steamId": "3829914717",
+      "version": "1.32.1.0"
+    },
+    {
+      "author": "Ketschbopp",
+      "name": "Dominion UI Addon",
+      "steamId": "3838129140",
+      "version": "0.1.0"
     },
     {
       "author": "Dubwise",
@@ -246,7 +282,7 @@
       "author": "alite",
       "name": "EBSG Framework",
       "steamId": "3112549163",
-      "version": null
+      "version": "1.2026.12.31"
     },
     {
       "author": "StatistNo1",
@@ -270,18 +306,12 @@
       "author": "Argón",
       "name": "Expanded Materials - Christmas",
       "steamId": "2687653217",
-      "version": "2025.0"
+      "version": "2026.0"
     },
     {
       "author": "Rainbeau Flambe (original) & Kiame Vivacity (1.0 to 1.3) & TheRealLemon",
       "name": "Faction Control (1.4-1.6)",
       "steamId": "2882785581",
-      "version": null
-    },
-    {
-      "author": "jaeger972",
-      "name": "Faction Territories and Vassalage",
-      "steamId": "3626725895",
       "version": null
     },
     {
@@ -354,7 +384,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.4.0"
+      "version": "3.0.5.0"
     },
     {
       "author": "TadasTheLithuanian,  ported by b0nk",
@@ -363,16 +393,28 @@
       "version": "0.3.0"
     },
     {
+      "author": "jaeger972",
+      "name": "Hegemony - Faction Territories and Vassalage 2",
+      "steamId": "3825320105",
+      "version": null
+    },
+    {
       "author": "Sovereign,  Elseud,  DetVisor,  Sandwish,  Alite",
       "name": "Highborn Xenotype",
       "steamId": "3380776687",
       "version": null
     },
     {
+      "author": "WorldLeader",
+      "name": "HugsLib",
+      "steamId": "3844683842",
+      "version": null
+    },
+    {
       "author": "ChippedChap",
       "name": "I Clearly Have Enough! (Continued)",
       "steamId": "2023661266",
-      "version": "1.7.0"
+      "version": "1.7.1"
     },
     {
       "author": "Ludeon Studios",
@@ -390,6 +432,12 @@
       "author": "Jelly Creative",
       "name": "ISEKAI RPG LEVELING",
       "steamId": "3657580708",
+      "version": "1.2.1"
+    },
+    {
+      "author": "jaeger972",
+      "name": "Jaeger's Utility Framework",
+      "steamId": "3825311621",
       "version": null
     },
     {
@@ -483,6 +531,12 @@
       "version": "1.10.1"
     },
     {
+      "author": "Astryl",
+      "name": "Modern Social Tab",
+      "steamId": "3740700588",
+      "version": "1.0.0"
+    },
+    {
       "author": "ferny",
       "name": "More Prop Categories",
       "steamId": "3167021055",
@@ -520,15 +574,15 @@
     },
     {
       "author": "Kiame Vivacity, Missionz3r0, Vendan, simeyo",
-      "name": "Path Avoid (1.6 Rebuild)",
+      "name": "Path Avoid (1.6/1.7)",
       "steamId": "3779284077",
-      "version": "1.6.0.5"
+      "version": "1.7.0.0"
     },
     {
       "author": "Mlie",
       "name": "Prisoners Should Fear Turrets",
       "steamId": "2602436826",
-      "version": "1.7.0"
+      "version": "1.7.1"
     },
     {
       "author": "ferny",
@@ -567,21 +621,9 @@
       "version": null
     },
     {
-      "author": "Kothliim",
-      "name": "Realistic Planets 2",
-      "steamId": "3776715150",
-      "version": null
-    },
-    {
       "author": "Uuugggg",
       "name": "Replace Stuff - Continued",
       "steamId": "3526354009",
-      "version": null
-    },
-    {
-      "author": "Torann",
-      "name": "Rim War",
-      "steamId": "2222935097",
       "version": null
     },
     {
@@ -603,22 +645,28 @@
       "version": null
     },
     {
+      "author": "BenFD",
+      "name": "RimMarket",
+      "steamId": "3817820660",
+      "version": "1.0.24"
+    },
+    {
       "author": "aRandomKiwi",
       "name": "RimSaves",
       "steamId": "1713367505",
       "version": null
     },
     {
-      "author": "RimWorld-CrowdControl",
-      "name": "RimWorld CrowdControl",
-      "steamId": "2865072319",
-      "version": "1.6.5"
-    },
-    {
       "author": "kanboru",
       "name": "Rimworld Interactive Chat Service - Addon",
       "steamId": "3760183125",
       "version": null
+    },
+    {
+      "author": "Patrick Schwarzer",
+      "name": "RimWorld: Living Waters",
+      "steamId": "3834245888",
+      "version": "1.6.2"
     },
     {
       "author": "Rocket",
@@ -657,12 +705,6 @@
       "version": null
     },
     {
-      "author": "Roundhead",
-      "name": "Sensible Factions",
-      "steamId": "3531306011",
-      "version": null
-    },
-    {
       "author": "kathanon",
       "name": "Show Weapon Tallies",
       "steamId": "2901520677",
@@ -672,7 +714,7 @@
       "author": "Arvkus,  Proxyer,  Lanilor",
       "name": "Simple Apparel Recycling",
       "steamId": "3239309389",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "pb3n,  Taranchuk",
@@ -723,7 +765,7 @@
       "version": null
     },
     {
-      "author": "Detvisor, Sovereign",
+      "author": "Detvisor, Sovereign, Asunib",
       "name": "Surrogate Mechanoid",
       "steamId": "3246748490",
       "version": null
@@ -732,12 +774,6 @@
       "author": "GHXX",
       "name": "Tech Advancing",
       "steamId": "735268789",
-      "version": null
-    },
-    {
-      "author": "The Doctor",
-      "name": "The News",
-      "steamId": "3734955637",
       "version": null
     },
     {
@@ -762,7 +798,7 @@
       "author": "Mlie",
       "name": "Use This Instead",
       "steamId": "3396308787",
-      "version": "1.7.0"
+      "version": "1.7.1"
     },
     {
       "author": "Andromeda",
@@ -787,18 +823,6 @@
       "name": "Vanilla Apparel Expanded — Accessories",
       "steamId": "2521176396",
       "version": null
-    },
-    {
-      "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk",
-      "name": "Vanilla Christmas Expanded",
-      "steamId": "3380695249",
-      "version": null
-    },
-    {
-      "author": "Oskar Potocki,  Kikohi",
-      "name": "Vanilla Christmas Expanded (Continued)",
-      "steamId": "2310043014",
-      "version": "1.7.0"
     },
     {
       "author": "Oskar Potocki,  Kikohi,  Helixien,  Sarg",
@@ -858,6 +882,12 @@
       "author": "Oskar Potocki,  Sarg Bjornson,  Chowder",
       "name": "Vanilla Ideology Expanded - Memes and Structures",
       "steamId": "2636329500",
+      "version": null
+    },
+    {
+      "author": "legodude17, Oskar Potocki",
+      "name": "Vanilla Outposts Expanded",
+      "steamId": "2688941031",
       "version": null
     },
     {
@@ -949,12 +979,6 @@
       "name": "Visual Exceptions",
       "steamId": "2538411704",
       "version": "1.5.1.0"
-    },
-    {
-      "author": "Adam Brown",
-      "name": "Vomit Rain",
-      "steamId": null,
-      "version": "1.0.0"
     },
     {
       "author": "Tiduin",

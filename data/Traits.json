@@ -6307,5 +6307,24 @@
     "ModSource": "InterRim Ballistic Missile",
     "modactive": false,
     "Version": 1
+  },
+  "ISF_Stargazer_0": {
+    "DefName": "ISF_Stargazer",
+    "Name": "Stargazer",
+    "Degree": 0,
+    "Description": "[PAWN_name] has spent a lifetime reading the night sky and knows what a smear of light is before the instruments agree. [PAWN_pronoun] resolves a detected world at a survey array faster than most.",
+    "Stats": [],
+    "Conflicts": [],
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 150,
+    "RemovePrice": 250,
+    "BypassLimit": false,
+    "CustomName": false,
+    "KarmaTypeForAdding": null,
+    "KarmaTypeForRemoving": null,
+    "ModSource": "Interstellar Framework",
+    "modactive": false,
+    "Version": 1
   }
 }

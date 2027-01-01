@@ -4,7 +4,7 @@
     "Enabled": true,
     "ModActive": true,
     "BasePrice": 1750,
-    "MinAge": 16,
+    "MinAge": 8,
     "MaxAge": 65,
     "AllowCustomXenotypes": true,
     "DefaultXenotype": "Baseliner",
@@ -14,7 +14,35 @@
       "AllowFemale": true,
       "AllowOther": false
     },
-    "XenotypePrices": {},
-    "EnabledXenotypes": {}
+    "XenotypePrices": {
+      "Baseliner": 1750.0,
+      "Dirtmole": 1750.0,
+      "Genie": 1750.0,
+      "Highmate": 1750.0,
+      "Hussar": 1750.0,
+      "Impid": 1750.0,
+      "Neanderthal": 1750.0,
+      "Pigskin": 1750.0,
+      "Sanguophage": 1750.0,
+      "Waster": 1750.0,
+      "Yttakin": 1750.0,
+      "HBX_Highborn": 1750.0,
+      "Starjack": 1750.0
+    },
+    "EnabledXenotypes": {
+      "Baseliner": true,
+      "Dirtmole": true,
+      "Genie": true,
+      "Highmate": true,
+      "Hussar": true,
+      "Impid": true,
+      "Neanderthal": true,
+      "Pigskin": true,
+      "Sanguophage": true,
+      "Waster": true,
+      "Yttakin": true,
+      "HBX_Highborn": true,
+      "Starjack": true
+    }
   }
 }
